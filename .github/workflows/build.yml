@@ -35,7 +35,8 @@ jobs:
         run: composer analyse
 
   build:
-    uses: AxolotlBucketLabs/DevTools/.github/workflows/build-virion.yml@latest
+    uses: AxolotlBucketLabs/DevTools/.github/workflows/build-plugin.yml@latest
     with:
+      type: virion
       project: .
       php-version: '8.4'
